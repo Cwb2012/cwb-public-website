@@ -810,7 +810,7 @@ async function loadProducts(){
 
   try{
     const {data,error} = await db
-       .from("products")
+       .from("cwb_public_products")
        .select(`
         id,
         name,
